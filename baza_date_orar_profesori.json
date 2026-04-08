@@ -1,0 +1,15 @@
+[
+  {
+  "cod_profesor": 0,
+  "nume_profesor": "",
+  "ore_libere":
+    [
+      {
+        "luni":0,
+        "marti":0,
+        "miercuri":0,
+        "vineri":0
+      }
+    ]
+  }
+]

@@ -1,0 +1,30 @@
+{
+    "produse": [
+        {
+            "nume_produs": "faina",
+            "cod_produs": 1,
+            "cantitate": 3,
+            "pret": 10
+        },
+        {
+            "nume_produs": "carne",
+            "cod_produs": 2,
+            "cantitate": 254,
+            "pret": 20
+        },
+        {
+            "nume_produs": "lamai",
+            "cod_produs": 3,
+            "cantitate": 3,
+            "pret": 30
+        },
+        {
+            "nume_produs": "castraveti",
+            "cod_produs": 4,
+            "cantitate": 5,
+            "pret": 15
+        }
+    ],
+    "bani": 5,
+    "json": "aici"
+}

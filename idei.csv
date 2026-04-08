@@ -1,0 +1,14 @@
+Aplicatie de plata abonamente scoala de muzica:
+- creare cont cu email, parola si user si salvare in baza de date (json) - DONE
+- verifica cate ore mai ai din abonament - DONE
+- selecteaza tip abonament si updateaza nr de ore disponibile - DONE
+- sa nu poti trece in calendar decat daca mai ai ore disponibile in abonament - DONE
+- pune in calendar (daca se poate updatat de profesori*) data si ora lectiei, daca profesorul are ore libere in zilele selectate - DONE
+* profesorul sa iti dea un cod (pe langa parola si user pe care le stabileste fiecare utilizator) cu care poti accesa calendarul lui sa vezi cand are liber sa te programezi
+- login la cont cu parola si user (dictionar) - DONE
+- sectiune de note de curs unde pot sa incarce profesorii tema, piesa lucrata la acel moment si alte mentiuni (dictionar) - DONE
+
+- sectiune de mesaje (pentru securitate MESAGERIA sa fie in aplicatie si nu prin numar de telefon al profesorului) - LATER
+
+
+
